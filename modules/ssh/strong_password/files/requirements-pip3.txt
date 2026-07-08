@@ -1,2 +1,2 @@
-paramiko == 2.10.1
+paramiko == 5.0.0
 datetime == 4.3
